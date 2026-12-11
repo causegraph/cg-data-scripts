@@ -374,8 +374,8 @@
         "start_year": 2014
     },
     "asia": {
-        "end_id": "Q126684750",
-        "end_year": 2025,
+        "end_id": "Q140795872",
+        "end_year": 2027,
         "search_query": {
             "lang": "en",
             "prefix": "",
@@ -1910,8 +1910,8 @@
             "prefix": "",
             "suffix": " in Iceland"
         },
-        "start_id": "Q139855665",
-        "start_year": 1739
+        "start_id": "Q141831108",
+        "start_year": 1738
     },
     "india": {
         "end_id": "Q140818949",
@@ -4451,8 +4451,8 @@
             "prefix": "",
             "suffix": " in Venezuela"
         },
-        "start_id": "Q6366280",
-        "start_year": 1830
+        "start_id": "Q55542814",
+        "start_year": 1777
     },
     "video_gaming": {
         "end_id": "Q140981675",
